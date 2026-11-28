@@ -1,9 +1,3 @@
-#Parameters
-# No script-level parameters are required.
-
-#Functions
-function Manage-DnsServer {
-
 <#
 .SYNOPSIS
     Manages a DNS Server by creating a host record for every host in a text file.
@@ -29,6 +23,7 @@ function Manage-DnsServer {
     Author: Harmanpreet Kaur
     Created: 2026-11-24
 #>
+function Manage-DnsServer {
 
     [CmdletBinding()]
     param(
@@ -56,3 +51,4 @@ function Manage-DnsServer {
 
 #Execution Code
 Manage-DnsServer
+
